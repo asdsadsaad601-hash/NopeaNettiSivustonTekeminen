@@ -1,92 +1,192 @@
 <!DOCTYPE html>
-<html lang="fi">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nopeanettisivustotekeminen</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nopeanettisivustontekeminen | Islamic Classroom</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f6f8f5;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(rgba(0, 70, 40, 0.85), rgba(0, 70, 40, 0.85)),
+        url("https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=1200&q=80");
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.3em;
+      margin-top: 15px;
+      color: #e0e0e0;
+    }
+
+    nav {
+      background-color: #0c3b2e;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 12px 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d4af37;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #0c3b2e;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .about {
+      background-color: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .books {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .book {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.06);
+      transition: transform 0.3s;
+    }
+
+    .book:hover {
+      transform: translateY(-4px);
+    }
+
+    .book h3 {
+      color: #0c3b2e;
+      margin-bottom: 10px;
+    }
+
+    .book a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      background-color: #0c3b2e;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .book a:hover {
+      background-color: #d4af37;
+      color: #0c3b2e;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #0c3b2e;
+      color: #fff;
+      padding: 25px 0;
+      margin-top: 60px;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9em;
+    }
+  </style>
 </head>
-<body class="bg-white text-gray-800 font-sans">
-  <!-- Header -->
-  <header class="bg-gradient-to-r from-blue-500 to-orange-400 text-white py-6 shadow-lg">
-    <div class="container mx-auto px-6 flex justify-between items-center">
-      <h1 class="text-2xl font-bold">Nopeanettisivustotekeminen</h1>
-      <nav class="space-x-4 text-lg">
-        <a href="#palvelut" class="hover:underline">Palvelut</a>
-        <a href="#portfolio" class="hover:underline">Portfolio</a>
-        <a href="#yhteys" class="hover:underline">Yhteys</a>
-      </nav>
-    </div>
+<body>
+  <header>
+    <h1>Welcome to Our Islamic Classroom</h1>
+    <p>A place of knowledge, peace, and faith</p>
   </header>
 
-  <!-- Hero Section -->
-  <section class="text-center py-20 bg-gradient-to-br from-orange-100 to-blue-100">
-    <h2 class="text-4xl font-bold mb-4">Verkkosivut pienille yrityksille helposti ja nopeasti</h2>
-    <p class="text-lg text-gray-700 max-w-xl mx-auto mb-8">Teen tyylikkäitä, toimivia ja edullisia nettisivuja, jotka näyttävät hyvältä ja tuovat asiakkaasi lähemmäs sinua.</p>
-    <a href="#yhteys" class="bg-orange-500 text-white px-6 py-3 rounded-xl font-semibold hover:bg-orange-600 transition">Ota yhteyttä</a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#books">Teachers' Books</a>
+  </nav>
+
+  <section id="home">
+    <h2>Assalamu Alaikum 🌙</h2>
+    <p>
+      Welcome to our online Islamic classroom, where we combine faith and education in a peaceful environment dedicated to learning and personal growth.
+      Our mission is to provide a space for teachers and students to connect through knowledge, guided by the light of the Qur’an and the teachings of the Prophet ﷺ.
+      Every lesson we share and every book we publish is a small step toward a community built on sincerity, kindness, and a love for learning.
+    </p>
   </section>
 
-  <!-- Palvelut -->
-  <section id="palvelut" class="py-16 bg-white">
-    <div class="container mx-auto px-6">
-      <h3 class="text-3xl font-bold text-center mb-10">Palvelut</h3>
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="bg-orange-50 p-6 rounded-2xl shadow">
-          <h4 class="text-xl font-semibold mb-2">Verkkosivujen suunnittelu</h4>
-          <p>Modernit ja nopeat sivut, jotka näyttävät hyvältä kaikilla laitteilla.</p>
-        </div>
-        <div class="bg-blue-50 p-6 rounded-2xl shadow">
-          <h4 class="text-xl font-semibold mb-2">Domain & Hosting</h4>
-          <p>Autan verkkotunnuksen ja palvelintilan hankinnassa ja asetuksissa.</p>
-        </div>
-        <div class="bg-orange-50 p-6 rounded-2xl shadow">
-          <h4 class="text-xl font-semibold mb-2">SEO & Ylläpito</h4>
-          <p>Hakukoneystävällinen rakenne ja jatkuva tuki, jotta sivusi pysyvät kunnossa.</p>
-        </div>
+  <section id="about" class="about">
+    <h2>About Our Classroom</h2>
+    <p>
+      Our classroom was founded with the goal of creating a calm and inspiring environment where students of all ages can explore Islamic knowledge with understanding and respect.
+      We focus on core subjects such as Qur’anic studies, Hadith, Arabic language, and Islamic history — all taught by passionate teachers who dedicate their time to nurturing minds and hearts.
+    </p>
+    <p>
+      Our teachers write and share their own educational materials to help students learn in a structured yet engaging way. 
+      Each book is designed to make complex topics easier to understand, encouraging reflection and practice in daily life.
+      Through both traditional and modern approaches, we aim to guide our students on a path of faith, knowledge, and self-betterment.
+    </p>
+  </section>
+
+  <section id="books">
+    <h2>Teachers’ Books</h2>
+    <p style="text-align:center;">Here you will find books written by our teachers. We will continue to update this section with new materials soon, Insha’Allah.</p>
+
+    <div class="books">
+      <div class="book">
+        <h3>Qur’an Studies – Volume 1</h3>
+        <p>By Ustadh Abdullah</p>
+        <a href="books/quran_studies.pdf" target="_blank">📖 Open PDF</a>
+      </div>
+      <div class="book">
+        <h3>Islamic History Basics</h3>
+        <p>By Teacher Fatima</p>
+        <a href="books/islamic_history.pdf" target="_blank">📖 Open PDF</a>
+      </div>
+      <div class="book">
+        <h3>Understanding Hadith</h3>
+        <p>By Ustadh Ahmed</p>
+        <a href="books/hadith.pdf" target="_blank">📖 Open PDF</a>
       </div>
     </div>
   </section>
 
-  <!-- Portfolio -->
-  <section id="portfolio" class="py-16 bg-gradient-to-r from-blue-50 to-orange-50">
-    <div class="container mx-auto px-6 text-center">
-      <h3 class="text-3xl font-bold mb-10">Portfolio</h3>
-      <p class="text-gray-700 mb-6">Tässä muutamia esimerkkejä tekemistäni sivustoista.</p>
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="bg-white shadow rounded-2xl p-4">
-          <div class="h-40 bg-gray-200 rounded mb-4"></div>
-          <p class="font-semibold">Yritys A – Kahvilasivusto</p>
-        </div>
-        <div class="bg-white shadow rounded-2xl p-4">
-          <div class="h-40 bg-gray-200 rounded mb-4"></div>
-          <p class="font-semibold">Yritys B – Kampaamo</p>
-        </div>
-        <div class="bg-white shadow rounded-2xl p-4">
-          <div class="h-40 bg-gray-200 rounded mb-4"></div>
-          <p class="font-semibold">Yritys C – Rakennusfirma</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Yhteystiedot -->
-  <section id="yhteys" class="py-16 bg-white">
-    <div class="container mx-auto px-6 text-center">
-      <h3 class="text-3xl font-bold mb-6">Ota yhteyttä</h3>
-      <p class="text-gray-700 mb-8">Haluatko uudet nettisivut? Ota yhteyttä ja tehdään se nopeasti ja helposti!</p>
-      <form class="max-w-md mx-auto text-left">
-        <input type="text" placeholder="Nimi" class="w-full mb-4 p-3 border rounded-xl" required>
-        <input type="email" placeholder="Sähköposti" class="w-full mb-4 p-3 border rounded-xl" required>
-        <textarea placeholder="Viesti" class="w-full mb-4 p-3 border rounded-xl" rows="4" required></textarea>
-        <button type="submit" class="w-full bg-blue-500 text-white py-3 rounded-xl font-semibold hover:bg-blue-600 transition">Lähetä</button>
-      </form>
-      <p class="mt-8 text-gray-600">Sähköposti: <a href="mailto:info@nopeanettisivustotekeminen.fi" class="text-blue-500 hover:underline">info@nopeanettisivustotekeminen.fi</a></p>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-gradient-to-r from-blue-500 to-orange-400 text-white text-center py-6 mt-12">
-    <p>&copy; 2025 Nopeanettisivustotekeminen – Verkkosivut helposti ja nopeasti</p>
+  <footer>
+    <p>© 2025 Islamic Classroom | Built with 🤍 by Nopeanettisivustontekeminen</p>
   </footer>
 </body>
 </html>
