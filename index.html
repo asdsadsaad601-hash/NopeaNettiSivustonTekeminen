@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nopeanettisivustotekeminen</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-blue-500 to-orange-400 text-white py-6 shadow-lg">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Nopeanettisivustotekeminen</h1>
+      <nav class="space-x-4 text-lg">
+        <a href="#palvelut" class="hover:underline">Palvelut</a>
+        <a href="#portfolio" class="hover:underline">Portfolio</a>
+        <a href="#yhteys" class="hover:underline">Yhteys</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 bg-gradient-to-br from-orange-100 to-blue-100">
+    <h2 class="text-4xl font-bold mb-4">Verkkosivut pienille yrityksille helposti ja nopeasti</h2>
+    <p class="text-lg text-gray-700 max-w-xl mx-auto mb-8">Teen tyylikkäitä, toimivia ja edullisia nettisivuja, jotka näyttävät hyvältä ja tuovat asiakkaasi lähemmäs sinua.</p>
+    <a href="#yhteys" class="bg-orange-500 text-white px-6 py-3 rounded-xl font-semibold hover:bg-orange-600 transition">Ota yhteyttä</a>
+  </section>
+
+  <!-- Palvelut -->
+  <section id="palvelut" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-10">Palvelut</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-orange-50 p-6 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold mb-2">Verkkosivujen suunnittelu</h4>
+          <p>Modernit ja nopeat sivut, jotka näyttävät hyvältä kaikilla laitteilla.</p>
+        </div>
+        <div class="bg-blue-50 p-6 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold mb-2">Domain & Hosting</h4>
+          <p>Autan verkkotunnuksen ja palvelintilan hankinnassa ja asetuksissa.</p>
+        </div>
+        <div class="bg-orange-50 p-6 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold mb-2">SEO & Ylläpito</h4>
+          <p>Hakukoneystävällinen rakenne ja jatkuva tuki, jotta sivusi pysyvät kunnossa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="py-16 bg-gradient-to-r from-blue-50 to-orange-50">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10">Portfolio</h3>
+      <p class="text-gray-700 mb-6">Tässä muutamia esimerkkejä tekemistäni sivustoista.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white shadow rounded-2xl p-4">
+          <div class="h-40 bg-gray-200 rounded mb-4"></div>
+          <p class="font-semibold">Yritys A – Kahvilasivusto</p>
+        </div>
+        <div class="bg-white shadow rounded-2xl p-4">
+          <div class="h-40 bg-gray-200 rounded mb-4"></div>
+          <p class="font-semibold">Yritys B – Kampaamo</p>
+        </div>
+        <div class="bg-white shadow rounded-2xl p-4">
+          <div class="h-40 bg-gray-200 rounded mb-4"></div>
+          <p class="font-semibold">Yritys C – Rakennusfirma</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Yhteystiedot -->
+  <section id="yhteys" class="py-16 bg-white">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-6">Ota yhteyttä</h3>
+      <p class="text-gray-700 mb-8">Haluatko uudet nettisivut? Ota yhteyttä ja tehdään se nopeasti ja helposti!</p>
+      <form class="max-w-md mx-auto text-left">
+        <input type="text" placeholder="Nimi" class="w-full mb-4 p-3 border rounded-xl" required>
+        <input type="email" placeholder="Sähköposti" class="w-full mb-4 p-3 border rounded-xl" required>
+        <textarea placeholder="Viesti" class="w-full mb-4 p-3 border rounded-xl" rows="4" required></textarea>
+        <button type="submit" class="w-full bg-blue-500 text-white py-3 rounded-xl font-semibold hover:bg-blue-600 transition">Lähetä</button>
+      </form>
+      <p class="mt-8 text-gray-600">Sähköposti: <a href="mailto:info@nopeanettisivustotekeminen.fi" class="text-blue-500 hover:underline">info@nopeanettisivustotekeminen.fi</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-blue-500 to-orange-400 text-white text-center py-6 mt-12">
+    <p>&copy; 2025 Nopeanettisivustotekeminen – Verkkosivut helposti ja nopeasti</p>
+  </footer>
+</body>
+</html>
